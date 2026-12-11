@@ -7,7 +7,18 @@
   <meta name="description" content="Central de atendimento e perguntas frequentes do Portal do Invocador. Envie sugestões de marcos históricos ou correções." />
   <link rel="stylesheet" href="/src/css/components.css" />
   <link rel="stylesheet" href="/src/css/responsive.css" />
+<<<<<<< HEAD
+
+  <style>
+    .support-card-title {
+      font-size: 1.25rem;
+      color: var(--color-fg-primary);
+      margin-bottom: 12px;
+    }
+  </style>
+=======
    <link rel="stylesheet" href="/src/css/tokens.css" />
+>>>>>>> c4a0e1dae2a9482d856db6f6412451f987231370
 </head>
 <body>
 
@@ -52,6 +63,51 @@
       </div>
     </section>
 
+        <!-- INFORMAÇÕES DE SUPORTE -->
+    <section aria-label="Informações de suporte" style="padding-top: 48px;">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px;">
+
+          <div class="hextech-card" style="padding: 24px;">
+            <h2 class="support-card-title">
+              STATUS DOS ARQUIVOS
+            </h2>
+            <p style="font-size: 0.88rem; color: var(--color-success); margin-bottom: 12px;">
+              <strong style="color: var(--color-success);"><span aria-hidden="true">● </span>SISTEMA OPERACIONAL (100% ONLINE)</strong>
+            </p>
+            <p style="font-size: 0.92rem; color: var(--color-fg-secondary);">
+              Todos os registros históricos, catálogos de campeões e mapas regionais estão sincronizados e disponíveis para consulta.
+            </p>
+          </div>
+
+          <div class="hextech-card" style="padding: 24px;">
+            <h2 style="font-size: 1.25rem; color: var(--color-fg-primary); margin-bottom: 12px;">
+              TEMPO MÉDIO DE RESPOSTA
+            </h2>
+            <p style="font-size: 0.88rem; color: var(--color-gold-primary); margin-bottom: 12px;">
+              <strong>ATÉ 48 HORAS HEXTECH</strong>
+            </p>
+            <p style="font-size: 0.92rem; color: var(--color-fg-secondary);">
+              Nossa ordem de escribas analisa individualmente cada sugestão de marco histórico, relato de erro e contribuição de lore.
+            </p>
+          </div>
+
+          <div class="hextech-card" style="padding: 24px;">
+            <h2 style="font-size: 1.25rem; color: var(--color-fg-primary); margin-bottom: 12px;">
+              CURADORIA &amp; FONTES OFICIAIS
+            </h2>
+            <p style="font-size: 0.88rem; color: var(--color-magic-cyan); margin-bottom: 12px;">
+              <strong>ACERVO VERIFICADO (2009–2026)</strong>
+            </p>
+            <p style="font-size: 0.92rem; color: var(--color-fg-secondary);">
+              Todas as biografias e cronologias seguem os registros canônicos do Universo Runeterra e dos arquivos oficiais da Riot Games.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
     <!-- FORMULÁRIO DE CONTATO & INFORMAÇÕES -->
     <section class="section" aria-labelledby="form-section-title">
       <div class="container">
@@ -59,7 +115,7 @@
           
           <!-- Coluna 1: Formulário com Validação -->
           <div class="hextech-card" style="padding: 36px;">
-            <h2 id="form-section-title" style="font-size: 1.6rem; color: #F0E6D2; margin-bottom: 24px;">ENVIE UMA MENSAGEM AOS ESCRIBAS</h2>
+            <h2 id="form-section-title" style="font-size: 1.6rem; color: var(--color-fg-primary); margin-bottom: 24px;">ENVIE UMA MENSAGEM AOS ESCRIBAS</h2>
             
             <form id="contact-form" novalidate>
               <div class="form-group">
@@ -96,7 +152,7 @@
 
               <!-- Toast de Confirmação -->
               <div id="toast-success" class="toast-success" role="alert">
-                <strong style="color: #2DEB90; display: block; margin-bottom: 4px;">Mensagem Enviada com Sucesso!</strong>
+                <strong style="color: var(--color-success); display: block; margin-bottom: 4px;">Mensagem Enviada com Sucesso!</strong>
                 <span>Seus dados foram validados e recebidos pelos escribas do Portal do Invocador.</span>
               </div>
             </form>
@@ -105,15 +161,15 @@
           <!-- Coluna 2: Informações Institucionais -->
           <div style="display: flex; flex-direction: column; gap: 24px;">
             <div class="hextech-card" style="padding: 30px;">
-              <h3 style="color: #F0E6D2; margin-bottom: 12px;">Sobre a Curadoria</h3>
-              <p style="font-size: 0.92rem; color: #A09B8C; margin-bottom: 16px;">O Portal do Invocador foi idealizado como uma homenagem ao ecossistema da Riot Games e como um ambiente fértil de aprendizado prático para novos desenvolvedores.</p>
-              <div style="font-size: 0.85rem; color: #C8AA6E;">Ambiente de Desenvolvimento: HTML5 + CSS3 + Vanilla JS sem dependências externas.</div>
+              <h3 style="color: var(--color-fg-primary); margin-bottom: 12px;">Sobre a Curadoria</h3>
+              <p style="font-size: 0.92rem; color: var(--color-fg-secondary); margin-bottom: 16px;">O Portal do Invocador foi idealizado como uma homenagem ao ecossistema da Riot Games e como um ambiente fértil de aprendizado prático para novos desenvolvedores.</p>
+              <div style="font-size: 0.85rem; color: var(--color-gold-primary);">Ambiente de Desenvolvimento: HTML5 + CSS3 + Vanilla JS sem dependências externas.</div>
             </div>
 
             <div class="hextech-card" style="padding: 30px;">
-              <h3 style="color: #F0E6D2; margin-bottom: 12px;">Diretrizes dos Escribas</h3>
-              <p style="font-size: 0.92rem; color: #A09B8C; margin-bottom: 12px;">Para agilizar a análise de sugestões e registros históricos pela Cidadela:</p>
-              <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; color: #9A958A;">
+              <h3 style="color: var(--color-fg-primary); margin-bottom: 12px;">Diretrizes dos Escribas</h3>
+              <p style="font-size: 0.92rem; color: var(--color-fg-secondary); margin-bottom: 12px;">Para agilizar a análise de sugestões e registros históricos pela Cidadela:</p>
+              <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; color: var(--color-fg-muted);">
                 <li>✓ Informe o ano ou temporada exata do marco sugerido</li>
                 <li>✓ Cite a região ou campeões envolvidos no evento</li>
                 <li>✓ Inclua fontes oficiais (Universo LoL, patch notes ou vídeos)</li>
@@ -127,7 +183,7 @@
     </section>
 
     <!-- FAQ SANFONA (ACCORDION) -->
-    <section class="section" style="background-color: #0A1428; border-top: 1px solid #785A28;" aria-labelledby="faq-title">
+    <section class="section" style="background-color: var(--color-surfaces-card); border-top: 1px solid var(--color-border-default);" aria-labelledby="faq-title">
       <div class="container">
         <div class="section-header">
           <h2 id="faq-title" class="section-title">PERGUNTAS FREQUENTES</h2>
@@ -226,7 +282,7 @@
         <div>
           <h3 class="footer-col-title">PORTAL DO INVOCADOR</h3>
           <p style="font-size: 0.9rem; max-width: 420px; margin-bottom: 16px;">Projeto fictício de acervo comemorativo e educativo dedicado a registrar a história de League of Legends e proporcionar experiência prática de manutenção web.</p>
-          <span style="font-size: 0.8rem; color: #0AC8B9;">Desenvolvido para treinamento e capacitação de Jovem Aprendiz.</span>
+          <span style="font-size: 0.8rem; color: var(--color-magic-cyan);">Desenvolvido para treinamento e capacitação de Jovem Aprendiz.</span>
         </div>
 
         <div>
