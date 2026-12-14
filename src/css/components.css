@@ -1183,3 +1183,9 @@ textarea.form-control {
   color: var(--color-fg-muted);
 
 }
+
+.support-card-title {
+  font-size: 1.25rem;
+  color: var(--color-fg-primary);
+  margin-bottom: 12px;
+}
