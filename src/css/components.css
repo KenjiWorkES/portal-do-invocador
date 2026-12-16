@@ -1184,8 +1184,122 @@ textarea.form-control {
 
 }
 
-.support-card-title {
+.support {
+  padding-top: 48px;
+}
+
+.support__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 24px;
+}
+
+.support-card {
+  padding: 24px;
+}
+
+.support-card__title {
   font-size: 1.25rem;
   color: var(--color-fg-primary);
   margin-bottom: 12px;
+}
+
+.support-card__highlight {
+  font-size: 0.88rem;
+  margin-bottom: 12px;
+}
+
+.support-card__highlight--online,
+.toast-success__title {
+  color: var(--color-success);
+}
+
+.support-card__highlight strong {
+  color: inherit;
+}
+
+.support-card__highlight--response {
+  color: var(--color-gold-primary);
+}
+
+.support-card__highlight--verified {
+  color: var(--color-magic-cyan);
+}
+
+.support-card__description,
+.contact-info__description {
+  font-size: 0.92rem;
+  color: var(--color-fg-secondary);
+}
+
+.contact-form {
+  padding: 36px;
+}
+
+.contact-form__title {
+  font-size: 1.6rem;
+  color: var(--color-fg-primary);
+  margin-bottom: 24px;
+}
+
+.contact-form__submit {
+  width: 100%;
+}
+
+.toast-success__title {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-info__card {
+  padding: 30px;
+}
+
+.contact-info__title {
+  color: var(--color-fg-primary);
+  margin-bottom: 12px;
+}
+
+.contact-info__description--about {
+  margin-bottom: 16px;
+}
+
+.contact-info__description--guidelines {
+  margin-bottom: 12px;
+}
+
+.contact-info__environment {
+  font-size: 0.85rem;
+  color: var(--color-gold-primary);
+}
+
+.contact-info__guidelines {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--color-fg-muted);
+}
+
+.section--contact-faq {
+  background-color: var(--color-surfaces-card);
+  border-top: 1px solid var(--color-border-default);
+}
+
+.footer-hextech__description {
+  font-size: 0.9rem;
+  max-width: 420px;
+  margin-bottom: 16px;
+}
+
+.footer-hextech__note {
+  font-size: 0.8rem;
+  color: var(--color-magic-cyan);
 }
